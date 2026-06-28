@@ -85,17 +85,17 @@ export default function Envelope({ onUnlock }: EnvelopeProps) {
           <div className="absolute inset-0 bg-black/5 rounded-2xl blur-lg transform translate-y-4 scale-95" />
 
           {/* Envelope Body */}
-          <div className="absolute inset-0 bg-[#FFB7C5]/10 border border-[#FFB7C5]/30 rounded-2xl overflow-hidden backdrop-blur-sm shadow-sm flex items-center justify-center">
+          <div className="absolute inset-0 bg-[#FFB7C5]/10 border border-[#FFB7C5]/30 rounded-2xl overflow-visible backdrop-blur-sm shadow-sm flex items-center justify-center">
             
             {/* Triangular Flap (Back panel styling) */}
-            <div className="absolute inset-0 bg-[#FFB7C5]/15" style={{ clipPath: 'polygon(0% 0%, 100% 0%, 50% 55%)' }} />
+            <div className="absolute inset-0 bg-[#FFB7C5]/15 rounded-2xl" style={{ clipPath: 'polygon(0% 0%, 100% 0%, 50% 55%)' }} />
             
             {/* Left/Right folding flaps */}
-            <div className="absolute inset-0 bg-[#FFB7C5]/5" style={{ clipPath: 'polygon(0% 100%, 50% 50%, 0% 0%)' }} />
-            <div className="absolute inset-0 bg-[#FFB7C5]/5" style={{ clipPath: 'polygon(100% 100%, 50% 50%, 100% 0%)' }} />
+            <div className="absolute inset-0 bg-[#FFB7C5]/5 rounded-2xl" style={{ clipPath: 'polygon(0% 100%, 50% 50%, 0% 0%)' }} />
+            <div className="absolute inset-0 bg-[#FFB7C5]/5 rounded-2xl" style={{ clipPath: 'polygon(100% 100%, 50% 50%, 100% 0%)' }} />
             
             {/* Bottom Folding Flap */}
-            <div className="absolute inset-0 bg-[#FFB7C5]/10 border-t border-[#FFB7C5]/20" style={{ clipPath: 'polygon(0% 100%, 100% 100%, 50% 48%)' }} />
+            <div className="absolute inset-0 bg-[#FFB7C5]/10 border-t border-[#FFB7C5]/20 rounded-2xl" style={{ clipPath: 'polygon(0% 100%, 100% 100%, 50% 48%)' }} />
 
             {/* Pulsing Seal */}
             <AnimatePresence>
@@ -125,8 +125,8 @@ export default function Envelope({ onUnlock }: EnvelopeProps) {
               {isOpen && (
                 <motion.div
                   initial={{ y: 0, opacity: 0, scale: 0.9 }}
-                  animate={{ y: -60, opacity: 1, scale: 1 }}
-                  exit={{ y: -100, opacity: 0 }}
+                  animate={{ y: -120, opacity: 1, scale: 1 }}
+                  exit={{ y: -200, opacity: 0 }}
                   transition={{ duration: 1, delay: 0.4, ease: 'easeOut' }}
                   className="absolute z-20 w-72 h-44 bg-white rounded-xl shadow-xl border border-[#FFB7C5]/30 p-5 flex flex-col justify-between"
                   id="sliding-letter"

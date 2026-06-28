@@ -7,6 +7,7 @@ import SpotifyWidget from './components/SpotifyWidget';
 import MemoryMap from './components/MemoryMap';
 import VoiceNote from './components/VoiceNote';
 import Gallery from './components/Gallery';
+import Timeline from './components/Timeline';
 import { Letter } from './types';
 import { Heart, Sparkles } from 'lucide-react';
 
@@ -104,7 +105,12 @@ export default function App() {
 
               </div>
 
-              {/* Column 3: Wide Polaroid Gallery & Video Player (col-span-12) */}
+              {/* Column 3: Timeline Journey (col-span-12) */}
+              <section className="w-full lg:col-span-12">
+                <Timeline />
+              </section>
+
+              {/* Column 4: Wide Polaroid Gallery & Video Player (col-span-12) */}
               <section className="w-full lg:col-span-12">
                 <Gallery />
               </section>
