@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Dancing Script", cursive, serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+}
+
+body {
+  background-color: #FDFBF7;
+  color: #4A3E3D;
+  font-family: var(--font-sans);
+}
+
+/* Scrollbar customizations */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(74, 62, 61, 0.15);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(74, 62, 61, 0.3);
+}
+
+/* Custom transitions and interactive classes */
+.hover-glow:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(255, 183, 197, 0.4);
+}
+
+@keyframes pulse-wave {
+  0%, 100% {
+    transform: scaleY(0.3);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+/* Leaflet map popup aesthetic customizations */
+.leaflet-popup-content-wrapper {
+  background: #FDFBF7 !important;
+  border: 1px solid rgba(255, 183, 197, 0.3) !important;
+  border-radius: 12px !important;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08) !important;
+}
+
+.leaflet-popup-tip {
+  background: #FDFBF7 !important;
+  border-left: 1px solid rgba(255, 183, 197, 0.2) !important;
+  border-bottom: 1px solid rgba(255, 183, 197, 0.2) !important;
+}
+
+/* Custom waveform-pulse animations */
+.waveform-pulse {
+  animation: pulse-wave 1s ease-in-out infinite;
+}

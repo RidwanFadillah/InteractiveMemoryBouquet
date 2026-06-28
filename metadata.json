@@ -1,0 +1,6 @@
+{
+  "name": "Interactive Memory Bouquet",
+  "description": "An aesthetic digital memory bouquet for couples featuring an interactive floral arrangement, sweet letters, a custom music player, memory gallery, custom video/voice player, and an interactive memory map.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
